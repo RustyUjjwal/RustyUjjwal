@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" role="img" aria-label="Valorant Career Act Log">
+  <defs>
+    <clipPath id="val-career-outer">
+      <polygon points="16,2 858,2 858,236 844,250 2,250 2,16" />
+    </clipPath>
+  </defs>
+  <style>
+@keyframes valPeakPulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .val-peak { animation: valPeakPulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#val-career-outer)">
+    <rect x="0" y="0" width="860" height="252" fill="#0f1923" />
+    <g opacity="0.65"><line x1="40" y1="0" x2="40" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="80" y1="0" x2="80" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="120" y1="0" x2="120" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="160" y1="0" x2="160" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="200" y1="0" x2="200" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="240" y1="0" x2="240" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="280" y1="0" x2="280" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="320" y1="0" x2="320" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="360" y1="0" x2="360" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="400" y1="0" x2="400" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="440" y1="0" x2="440" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="480" y1="0" x2="480" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="520" y1="0" x2="520" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="560" y1="0" x2="560" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="600" y1="0" x2="600" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="640" y1="0" x2="640" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="680" y1="0" x2="680" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="720" y1="0" x2="720" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="760" y1="0" x2="760" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="800" y1="0" x2="800" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="840" y1="0" x2="840" y2="252" stroke="#172534" stroke-width="0.75" /><line x1="0" y1="40" x2="860" y2="40" stroke="#172534" stroke-width="0.75" /><line x1="0" y1="80" x2="860" y2="80" stroke="#172534" stroke-width="0.75" /><line x1="0" y1="120" x2="860" y2="120" stroke="#172534" stroke-width="0.75" /><line x1="0" y1="160" x2="860" y2="160" stroke="#172534" stroke-width="0.75" /><line x1="0" y1="200" x2="860" y2="200" stroke="#172534" stroke-width="0.75" /><line x1="0" y1="240" x2="860" y2="240" stroke="#172534" stroke-width="0.75" /></g>
+
+    <rect x="0" y="0" width="860" height="44" fill="#152230" />
+    <line x1="0" y1="44" x2="860" y2="44" stroke="#25374a" stroke-width="1" />
+    <rect x="0" y="0" width="6" height="44" fill="#ff4655" />
+    <g transform="translate(22, 14) scale(0.95)" fill="#ff4655">
+    <polygon points="0,2 9,14 4.2,14 0,8.2" />
+    <polygon points="18,2 10.6,12 13.8,12 18,6.5" />
+    <polygon points="5.5,2 11.4,10.2 14.5,10.2 8.8,2" opacity="0.88" />
+  </g>
+    <text x="48" y="26.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="2" fill="#ece8e1">// CAREER ACT LOG</text>
+    <text x="218" y="26.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#60768c">26-WEEK MATCH MATRIX</text>
+    <text x="832" y="26.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#ff4655">COMPETITIVE</text>
+
+    <!-- 26x7 Tactical Heatmap -->
+    <polygon class="" points="31,68 43.5,68 43.5,80.5 40.5,83.5 28,83.5 28,71" fill="#162433" />
+<polygon class="" points="31,88 43.5,88 43.5,100.5 40.5,103.5 28,103.5 28,91" fill="#162433" />
+<polygon class="" points="31,108 43.5,108 43.5,120.5 40.5,123.5 28,123.5 28,111" fill="#162433" />
+<polygon class="" points="31,128 43.5,128 43.5,140.5 40.5,143.5 28,143.5 28,131" fill="#162433" />
+<polygon class="" points="31,148 43.5,148 43.5,160.5 40.5,163.5 28,163.5 28,151" fill="#162433" />
+<polygon class="" points="31,168 43.5,168 43.5,180.5 40.5,183.5 28,183.5 28,171" fill="#162433" />
+<polygon class="" points="31,188 43.5,188 43.5,200.5 40.5,203.5 28,203.5 28,191" fill="#162433" />
+<polygon class="" points="51,68 63.5,68 63.5,80.5 60.5,83.5 48,83.5 48,71" fill="#162433" />
+<polygon class="" points="51,88 63.5,88 63.5,100.5 60.5,103.5 48,103.5 48,91" fill="#162433" />
+<polygon class="" points="51,108 63.5,108 63.5,120.5 60.5,123.5 48,123.5 48,111" fill="#162433" />
+<polygon class="" points="51,128 63.5,128 63.5,140.5 60.5,143.5 48,143.5 48,131" fill="#162433" />
+<polygon class="" points="51,148 63.5,148 63.5,160.5 60.5,163.5 48,163.5 48,151" fill="#162433" />
+<polygon class="" points="51,168 63.5,168 63.5,180.5 60.5,183.5 48,183.5 48,171" fill="#162433" />
+<polygon class="" points="51,188 63.5,188 63.5,200.5 60.5,203.5 48,203.5 48,191" fill="#162433" />
+<polygon class="" points="71,68 83.5,68 83.5,80.5 80.5,83.5 68,83.5 68,71" fill="#9c2d3c" />
+<polygon class="" points="71,88 83.5,88 83.5,100.5 80.5,103.5 68,103.5 68,91" fill="#4b2330" />
+<polygon class="" points="71,108 83.5,108 83.5,120.5 80.5,123.5 68,123.5 68,111" fill="#4b2330" />
+<polygon class="" points="71,128 83.5,128 83.5,140.5 80.5,143.5 68,143.5 68,131" fill="#9c2d3c" />
+<polygon class="" points="71,148 83.5,148 83.5,160.5 80.5,163.5 68,163.5 68,151" fill="#162433" />
+<polygon class="" points="71,168 83.5,168 83.5,180.5 80.5,183.5 68,183.5 68,171" fill="#4b2330" />
+<polygon class="" points="71,188 83.5,188 83.5,200.5 80.5,203.5 68,203.5 68,191" fill="#9c2d3c" />
+<polygon class="" points="91,68 103.5,68 103.5,80.5 100.5,83.5 88,83.5 88,71" fill="#9c2d3c" />
+<polygon class="" points="91,88 103.5,88 103.5,100.5 100.5,103.5 88,103.5 88,91" fill="#4b2330" />
+<polygon class="" points="91,108 103.5,108 103.5,120.5 100.5,123.5 88,123.5 88,111" fill="#4b2330" />
+<polygon class="" points="91,128 103.5,128 103.5,140.5 100.5,143.5 88,143.5 88,131" fill="#9c2d3c" />
+<polygon class="" points="91,148 103.5,148 103.5,160.5 100.5,163.5 88,163.5 88,151" fill="#162433" />
+<polygon class="" points="91,168 103.5,168 103.5,180.5 100.5,183.5 88,183.5 88,171" fill="#4b2330" />
+<polygon class="" points="91,188 103.5,188 103.5,200.5 100.5,203.5 88,203.5 88,191" fill="#9c2d3c" />
+<polygon class="" points="111,68 123.5,68 123.5,80.5 120.5,83.5 108,83.5 108,71" fill="#162433" />
+<polygon class="" points="111,88 123.5,88 123.5,100.5 120.5,103.5 108,103.5 108,91" fill="#162433" />
+<polygon class="" points="111,108 123.5,108 123.5,120.5 120.5,123.5 108,123.5 108,111" fill="#162433" />
+<polygon class="" points="111,128 123.5,128 123.5,140.5 120.5,143.5 108,143.5 108,131" fill="#162433" />
+<polygon class="" points="111,148 123.5,148 123.5,160.5 120.5,163.5 108,163.5 108,151" fill="#162433" />
+<polygon class="" points="111,168 123.5,168 123.5,180.5 120.5,183.5 108,183.5 108,171" fill="#162433" />
+<polygon class="" points="111,188 123.5,188 123.5,200.5 120.5,203.5 108,203.5 108,191" fill="#162433" />
+<polygon class="" points="131,68 143.5,68 143.5,80.5 140.5,83.5 128,83.5 128,71" fill="#162433" />
+<polygon class="" points="131,88 143.5,88 143.5,100.5 140.5,103.5 128,103.5 128,91" fill="#162433" />
+<polygon class="" points="131,108 143.5,108 143.5,120.5 140.5,123.5 128,123.5 128,111" fill="#162433" />
+<polygon class="" points="131,128 143.5,128 143.5,140.5 140.5,143.5 128,143.5 128,131" fill="#162433" />
+<polygon class="" points="131,148 143.5,148 143.5,160.5 140.5,163.5 128,163.5 128,151" fill="#162433" />
+<polygon class="" points="131,168 143.5,168 143.5,180.5 140.5,183.5 128,183.5 128,171" fill="#162433" />
+<polygon class="" points="131,188 143.5,188 143.5,200.5 140.5,203.5 128,203.5 128,191" fill="#162433" />
+<polygon class="" points="151,68 163.5,68 163.5,80.5 160.5,83.5 148,83.5 148,71" fill="#162433" />
+<polygon class="" points="151,88 163.5,88 163.5,100.5 160.5,103.5 148,103.5 148,91" fill="#4b2330" />
+<polygon class="" points="151,108 163.5,108 163.5,120.5 160.5,123.5 148,123.5 148,111" fill="#4b2330" />
+<polygon class="" points="151,128 163.5,128 163.5,140.5 160.5,143.5 148,143.5 148,131" fill="#162433" />
+<polygon class="" points="151,148 163.5,148 163.5,160.5 160.5,163.5 148,163.5 148,151" fill="#162433" />
+<polygon class="" points="151,168 163.5,168 163.5,180.5 160.5,183.5 148,183.5 148,171" fill="#4b2330" />
+<polygon class="" points="151,188 163.5,188 163.5,200.5 160.5,203.5 148,203.5 148,191" fill="#162433" />
+<polygon class="" points="171,68 183.5,68 183.5,80.5 180.5,83.5 168,83.5 168,71" fill="#162433" />
+<polygon class="" points="171,88 183.5,88 183.5,100.5 180.5,103.5 168,103.5 168,91" fill="#162433" />
+<polygon class="" points="171,108 183.5,108 183.5,120.5 180.5,123.5 168,123.5 168,111" fill="#162433" />
+<polygon class="" points="171,128 183.5,128 183.5,140.5 180.5,143.5 168,143.5 168,131" fill="#162433" />
+<polygon class="" points="171,148 183.5,148 183.5,160.5 180.5,163.5 168,163.5 168,151" fill="#162433" />
+<polygon class="" points="171,168 183.5,168 183.5,180.5 180.5,183.5 168,183.5 168,171" fill="#162433" />
+<polygon class="" points="171,188 183.5,188 183.5,200.5 180.5,203.5 168,203.5 168,191" fill="#162433" />
+<polygon class="" points="191,68 203.5,68 203.5,80.5 200.5,83.5 188,83.5 188,71" fill="#162433" />
+<polygon class="" points="191,88 203.5,88 203.5,100.5 200.5,103.5 188,103.5 188,91" fill="#162433" />
+<polygon class="" points="191,108 203.5,108 203.5,120.5 200.5,123.5 188,123.5 188,111" fill="#162433" />
+<polygon class="" points="191,128 203.5,128 203.5,140.5 200.5,143.5 188,143.5 188,131" fill="#162433" />
+<polygon class="" points="191,148 203.5,148 203.5,160.5 200.5,163.5 188,163.5 188,151" fill="#162433" />
+<polygon class="" points="191,168 203.5,168 203.5,180.5 200.5,183.5 188,183.5 188,171" fill="#162433" />
+<polygon class="" points="191,188 203.5,188 203.5,200.5 200.5,203.5 188,203.5 188,191" fill="#162433" />
+<polygon class="" points="211,68 223.5,68 223.5,80.5 220.5,83.5 208,83.5 208,71" fill="#4b2330" />
+<polygon class="" points="211,88 223.5,88 223.5,100.5 220.5,103.5 208,103.5 208,91" fill="#9c2d3c" />
+<polygon class="" points="211,108 223.5,108 223.5,120.5 220.5,123.5 208,123.5 208,111" fill="#162433" />
+<polygon class="" points="211,128 223.5,128 223.5,140.5 220.5,143.5 208,143.5 208,131" fill="#4b2330" />
+<polygon class="" points="211,148 223.5,148 223.5,160.5 220.5,163.5 208,163.5 208,151" fill="#9c2d3c" />
+<polygon class="" points="211,168 223.5,168 223.5,180.5 220.5,183.5 208,183.5 208,171" fill="#162433" />
+<polygon class="" points="211,188 223.5,188 223.5,200.5 220.5,203.5 208,203.5 208,191" fill="#4b2330" />
+<polygon class="" points="231,68 243.5,68 243.5,80.5 240.5,83.5 228,83.5 228,71" fill="#162433" />
+<polygon class="" points="231,88 243.5,88 243.5,100.5 240.5,103.5 228,103.5 228,91" fill="#162433" />
+<polygon class="" points="231,108 243.5,108 243.5,120.5 240.5,123.5 228,123.5 228,111" fill="#162433" />
+<polygon class="" points="231,128 243.5,128 243.5,140.5 240.5,143.5 228,143.5 228,131" fill="#162433" />
+<polygon class="" points="231,148 243.5,148 243.5,160.5 240.5,163.5 228,163.5 228,151" fill="#162433" />
+<polygon class="" points="231,168 243.5,168 243.5,180.5 240.5,183.5 228,183.5 228,171" fill="#162433" />
+<polygon class="" points="231,188 243.5,188 243.5,200.5 240.5,203.5 228,203.5 228,191" fill="#162433" />
+<polygon class="" points="251,68 263.5,68 263.5,80.5 260.5,83.5 248,83.5 248,71" fill="#162433" />
+<polygon class="" points="251,88 263.5,88 263.5,100.5 260.5,103.5 248,103.5 248,91" fill="#162433" />
+<polygon class="" points="251,108 263.5,108 263.5,120.5 260.5,123.5 248,123.5 248,111" fill="#4b2330" />
+<polygon class="" points="251,128 263.5,128 263.5,140.5 260.5,143.5 248,143.5 248,131" fill="#9c2d3c" />
+<polygon class="" points="251,148 263.5,148 263.5,160.5 260.5,163.5 248,163.5 248,151" fill="#162433" />
+<polygon class="" points="251,168 263.5,168 263.5,180.5 260.5,183.5 248,183.5 248,171" fill="#4b2330" />
+<polygon class="" points="251,188 263.5,188 263.5,200.5 260.5,203.5 248,203.5 248,191" fill="#4b2330" />
+<polygon class="" points="271,68 283.5,68 283.5,80.5 280.5,83.5 268,83.5 268,71" fill="#162433" />
+<polygon class="" points="271,88 283.5,88 283.5,100.5 280.5,103.5 268,103.5 268,91" fill="#162433" />
+<polygon class="" points="271,108 283.5,108 283.5,120.5 280.5,123.5 268,123.5 268,111" fill="#162433" />
+<polygon class="" points="271,128 283.5,128 283.5,140.5 280.5,143.5 268,143.5 268,131" fill="#162433" />
+<polygon class="" points="271,148 283.5,148 283.5,160.5 280.5,163.5 268,163.5 268,151" fill="#162433" />
+<polygon class="" points="271,168 283.5,168 283.5,180.5 280.5,183.5 268,183.5 268,171" fill="#162433" />
+<polygon class="" points="271,188 283.5,188 283.5,200.5 280.5,203.5 268,203.5 268,191" fill="#162433" />
+<polygon class="" points="291,68 303.5,68 303.5,80.5 300.5,83.5 288,83.5 288,71" fill="#162433" />
+<polygon class="" points="291,88 303.5,88 303.5,100.5 300.5,103.5 288,103.5 288,91" fill="#162433" />
+<polygon class="" points="291,108 303.5,108 303.5,120.5 300.5,123.5 288,123.5 288,111" fill="#162433" />
+<polygon class="" points="291,128 303.5,128 303.5,140.5 300.5,143.5 288,143.5 288,131" fill="#162433" />
+<polygon class="" points="291,148 303.5,148 303.5,160.5 300.5,163.5 288,163.5 288,151" fill="#162433" />
+<polygon class="" points="291,168 303.5,168 303.5,180.5 300.5,183.5 288,183.5 288,171" fill="#162433" />
+<polygon class="" points="291,188 303.5,188 303.5,200.5 300.5,203.5 288,203.5 288,191" fill="#162433" />
+<polygon class="" points="311,68 323.5,68 323.5,80.5 320.5,83.5 308,83.5 308,71" fill="#162433" />
+<polygon class="" points="311,88 323.5,88 323.5,100.5 320.5,103.5 308,103.5 308,91" fill="#4b2330" />
+<polygon class="" points="311,108 323.5,108 323.5,120.5 320.5,123.5 308,123.5 308,111" fill="#9c2d3c" />
+<polygon class="" points="311,128 323.5,128 323.5,140.5 320.5,143.5 308,143.5 308,131" fill="#162433" />
+<polygon class="" points="311,148 323.5,148 323.5,160.5 320.5,163.5 308,163.5 308,151" fill="#4b2330" />
+<polygon class="" points="311,168 323.5,168 323.5,180.5 320.5,183.5 308,183.5 308,171" fill="#9c2d3c" />
+<polygon class="" points="311,188 323.5,188 323.5,200.5 320.5,203.5 308,203.5 308,191" fill="#162433" />
+<polygon class="" points="331,68 343.5,68 343.5,80.5 340.5,83.5 328,83.5 328,71" fill="#162433" />
+<polygon class="" points="331,88 343.5,88 343.5,100.5 340.5,103.5 328,103.5 328,91" fill="#162433" />
+<polygon class="" points="331,108 343.5,108 343.5,120.5 340.5,123.5 328,123.5 328,111" fill="#162433" />
+<polygon class="" points="331,128 343.5,128 343.5,140.5 340.5,143.5 328,143.5 328,131" fill="#162433" />
+<polygon class="" points="331,148 343.5,148 343.5,160.5 340.5,163.5 328,163.5 328,151" fill="#162433" />
+<polygon class="" points="331,168 343.5,168 343.5,180.5 340.5,183.5 328,183.5 328,171" fill="#162433" />
+<polygon class="" points="331,188 343.5,188 343.5,200.5 340.5,203.5 328,203.5 328,191" fill="#162433" />
+<polygon class="" points="351,68 363.5,68 363.5,80.5 360.5,83.5 348,83.5 348,71" fill="#162433" />
+<polygon class="" points="351,88 363.5,88 363.5,100.5 360.5,103.5 348,103.5 348,91" fill="#162433" />
+<polygon class="" points="351,108 363.5,108 363.5,120.5 360.5,123.5 348,123.5 348,111" fill="#162433" />
+<polygon class="" points="351,128 363.5,128 363.5,140.5 360.5,143.5 348,143.5 348,131" fill="#162433" />
+<polygon class="" points="351,148 363.5,148 363.5,160.5 360.5,163.5 348,163.5 348,151" fill="#162433" />
+<polygon class="" points="351,168 363.5,168 363.5,180.5 360.5,183.5 348,183.5 348,171" fill="#162433" />
+<polygon class="" points="351,188 363.5,188 363.5,200.5 360.5,203.5 348,203.5 348,191" fill="#162433" />
+<polygon class="" points="371,68 383.5,68 383.5,80.5 380.5,83.5 368,83.5 368,71" fill="#162433" />
+<polygon class="" points="371,88 383.5,88 383.5,100.5 380.5,103.5 368,103.5 368,91" fill="#162433" />
+<polygon class="" points="371,108 383.5,108 383.5,120.5 380.5,123.5 368,123.5 368,111" fill="#162433" />
+<polygon class="" points="371,128 383.5,128 383.5,140.5 380.5,143.5 368,143.5 368,131" fill="#162433" />
+<polygon class="" points="371,148 383.5,148 383.5,160.5 380.5,163.5 368,163.5 368,151" fill="#162433" />
+<polygon class="" points="371,168 383.5,168 383.5,180.5 380.5,183.5 368,183.5 368,171" fill="#162433" />
+<polygon class="" points="371,188 383.5,188 383.5,200.5 380.5,203.5 368,203.5 368,191" fill="#162433" />
+<polygon class="" points="391,68 403.5,68 403.5,80.5 400.5,83.5 388,83.5 388,71" fill="#162433" />
+<polygon class="" points="391,88 403.5,88 403.5,100.5 400.5,103.5 388,103.5 388,91" fill="#162433" />
+<polygon class="" points="391,108 403.5,108 403.5,120.5 400.5,123.5 388,123.5 388,111" fill="#162433" />
+<polygon class="" points="391,128 403.5,128 403.5,140.5 400.5,143.5 388,143.5 388,131" fill="#162433" />
+<polygon class="" points="391,148 403.5,148 403.5,160.5 400.5,163.5 388,163.5 388,151" fill="#162433" />
+<polygon class="" points="391,168 403.5,168 403.5,180.5 400.5,183.5 388,183.5 388,171" fill="#162433" />
+<polygon class="" points="391,188 403.5,188 403.5,200.5 400.5,203.5 388,203.5 388,191" fill="#162433" />
+<polygon class="" points="411,68 423.5,68 423.5,80.5 420.5,83.5 408,83.5 408,71" fill="#162433" />
+<polygon class="" points="411,88 423.5,88 423.5,100.5 420.5,103.5 408,103.5 408,91" fill="#162433" />
+<polygon class="" points="411,108 423.5,108 423.5,120.5 420.5,123.5 408,123.5 408,111" fill="#162433" />
+<polygon class="" points="411,128 423.5,128 423.5,140.5 420.5,143.5 408,143.5 408,131" fill="#162433" />
+<polygon class="" points="411,148 423.5,148 423.5,160.5 420.5,163.5 408,163.5 408,151" fill="#162433" />
+<polygon class="" points="411,168 423.5,168 423.5,180.5 420.5,183.5 408,183.5 408,171" fill="#162433" />
+<polygon class="" points="411,188 423.5,188 423.5,200.5 420.5,203.5 408,203.5 408,191" fill="#162433" />
+<polygon class="" points="431,68 443.5,68 443.5,80.5 440.5,83.5 428,83.5 428,71" fill="#4b2330" />
+<polygon class="" points="431,88 443.5,88 443.5,100.5 440.5,103.5 428,103.5 428,91" fill="#9c2d3c" />
+<polygon class="" points="431,108 443.5,108 443.5,120.5 440.5,123.5 428,123.5 428,111" fill="#162433" />
+<polygon class="" points="431,128 443.5,128 443.5,140.5 440.5,143.5 428,143.5 428,131" fill="#4b2330" />
+<polygon class="" points="431,148 443.5,148 443.5,160.5 440.5,163.5 428,163.5 428,151" fill="#9c2d3c" />
+<polygon class="" points="431,168 443.5,168 443.5,180.5 440.5,183.5 428,183.5 428,171" fill="#9c2d3c" />
+<polygon class="" points="431,188 443.5,188 443.5,200.5 440.5,203.5 428,203.5 428,191" fill="#4b2330" />
+<polygon class="" points="451,68 463.5,68 463.5,80.5 460.5,83.5 448,83.5 448,71" fill="#162433" />
+<polygon class="" points="451,88 463.5,88 463.5,100.5 460.5,103.5 448,103.5 448,91" fill="#162433" />
+<polygon class="" points="451,108 463.5,108 463.5,120.5 460.5,123.5 448,123.5 448,111" fill="#162433" />
+<polygon class="" points="451,128 463.5,128 463.5,140.5 460.5,143.5 448,143.5 448,131" fill="#162433" />
+<polygon class="" points="451,148 463.5,148 463.5,160.5 460.5,163.5 448,163.5 448,151" fill="#162433" />
+<polygon class="" points="451,168 463.5,168 463.5,180.5 460.5,183.5 448,183.5 448,171" fill="#162433" />
+<polygon class="" points="451,188 463.5,188 463.5,200.5 460.5,203.5 448,203.5 448,191" fill="#162433" />
+<polygon class="" points="471,68 483.5,68 483.5,80.5 480.5,83.5 468,83.5 468,71" fill="#9c2d3c" />
+<polygon class="" points="471,88 483.5,88 483.5,100.5 480.5,103.5 468,103.5 468,91" fill="#ff4655" />
+<polygon class="val-peak" points="471,108 483.5,108 483.5,120.5 480.5,123.5 468,123.5 468,111" fill="#2ee8c2" />
+<polygon class="" points="471,128 483.5,128 483.5,140.5 480.5,143.5 468,143.5 468,131" fill="#9c2d3c" />
+<polygon class="" points="471,148 483.5,148 483.5,160.5 480.5,163.5 468,163.5 468,151" fill="#ff4655" />
+<polygon class="" points="471,168 483.5,168 483.5,180.5 480.5,183.5 468,183.5 468,171" fill="#ff4655" />
+<polygon class="" points="471,188 483.5,188 483.5,200.5 480.5,203.5 468,203.5 468,191" fill="#9c2d3c" />
+<polygon class="" points="491,68 503.5,68 503.5,80.5 500.5,83.5 488,83.5 488,71" fill="#162433" />
+<polygon class="" points="491,88 503.5,88 503.5,100.5 500.5,103.5 488,103.5 488,91" fill="#162433" />
+<polygon class="" points="491,108 503.5,108 503.5,120.5 500.5,123.5 488,123.5 488,111" fill="#162433" />
+<polygon class="" points="491,128 503.5,128 503.5,140.5 500.5,143.5 488,143.5 488,131" fill="#162433" />
+<polygon class="" points="491,148 503.5,148 503.5,160.5 500.5,163.5 488,163.5 488,151" fill="#162433" />
+<polygon class="" points="491,168 503.5,168 503.5,180.5 500.5,183.5 488,183.5 488,171" fill="#162433" />
+<polygon class="" points="491,188 503.5,188 503.5,200.5 500.5,203.5 488,203.5 488,191" fill="#162433" />
+<polygon class="val-peak" points="511,68 523.5,68 523.5,80.5 520.5,83.5 508,83.5 508,71" fill="#2ee8c2" />
+<polygon class="val-peak" points="511,88 523.5,88 523.5,100.5 520.5,103.5 508,103.5 508,91" fill="#2ee8c2" />
+<polygon class="" points="511,108 523.5,108 523.5,120.5 520.5,123.5 508,123.5 508,111" fill="#ff4655" />
+<polygon class="val-peak" points="511,128 523.5,128 523.5,140.5 520.5,143.5 508,143.5 508,131" fill="#2ee8c2" />
+<polygon class="val-peak" points="511,148 523.5,148 523.5,160.5 520.5,163.5 508,163.5 508,151" fill="#2ee8c2" />
+<polygon class="" points="511,168 523.5,168 523.5,180.5 520.5,183.5 508,183.5 508,171" fill="#ff4655" />
+<polygon class="" points="511,188 523.5,188 523.5,200.5 520.5,203.5 508,203.5 508,191" fill="#ff4655" />
+<polygon class="" points="531,68 543.5,68 543.5,80.5 540.5,83.5 528,83.5 528,71" fill="#162433" />
+<polygon class="" points="531,88 543.5,88 543.5,100.5 540.5,103.5 528,103.5 528,91" fill="#4b2330" />
+<polygon class="" points="531,108 543.5,108 543.5,120.5 540.5,123.5 528,123.5 528,111" fill="#162433" />
+<polygon class="" points="531,128 543.5,128 543.5,140.5 540.5,143.5 528,143.5 528,131" fill="#162433" />
+<polygon class="" points="531,148 543.5,148 543.5,160.5 540.5,163.5 528,163.5 528,151" fill="#4b2330" />
+<polygon class="" points="531,168 543.5,168 543.5,180.5 540.5,183.5 528,183.5 528,171" fill="#9c2d3c" />
+<polygon class="" points="531,188 543.5,188 543.5,200.5 540.5,203.5 528,203.5 528,191" fill="#162433" />
+
+    <!-- Legend -->
+    <text x="28" y="227" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#60768c">26 WEEKS AGO</text>
+    <text x="398" y="227" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#60768c">IDLE</text>
+    <polygon points="410.5,217 420,217 420,226.5 417.5,229 408,229 408,219.5" fill="#162433" /><polygon points="427.5,217 437,217 437,226.5 434.5,229 425,229 425,219.5" fill="#4b2330" /><polygon points="444.5,217 454,217 454,226.5 451.5,229 442,229 442,219.5" fill="#9c2d3c" /><polygon points="461.5,217 471,217 471,226.5 468.5,229 459,229 459,219.5" fill="#ff4655" /><polygon points="478.5,217 488,217 488,226.5 485.5,229 476,229 476,219.5" fill="#2ee8c2" />
+    <text x="498" y="227" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#2ee8c2">ACE</text>
+
+    <!-- Right Column: Act Rank Emblem Card -->
+    <polygon points="576,66 832,66 832,128 822,138 566,138 566,76" fill="#152230" stroke="#364f69" stroke-width="1.2" />
+    <rect x="566" y="76" width="4" height="52" fill="#ad80eb" />
+
+    <!-- Custom Geometric Act Rank Crest -->
+    <g transform="translate(584, 76) scale(1)">
+        <polygon points="24,2 46,20 38,44 24,50 10,44 2,20" fill="#ad80eb" fill-opacity="0.16" stroke="#ad80eb" stroke-width="1.8" />
+        <polygon points="24,8 39,22 24,43 9,22" fill="#ad80eb" opacity="0.9" />
+        <polygon points="24,14 32,23 24,35 16,23" fill="#d9bdfc" />
+        <line x1="9" y1="22" x2="39" y2="22" stroke="#d9bdfc" stroke-width="1.2" opacity="0.7" /></g>
+
+    <text x="646" y="92" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6" fill="#60768c">CURRENT ACT RANK</text>
+    <text x="646" y="116" font-family="'Barlow Condensed', 'DIN Condensed', 'Arial Narrow', 'Impact', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="900" letter-spacing="1.4" fill="#ad80eb">DIAMOND III</text>
+    <text x="818" y="115" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="800" fill="#9db0c4">RR 160</text>
+
+    <!-- 3 Career Stat Boxes -->
+    <polygon points="573,150 650,150 650,221 643,228 566,228 566,157" fill="#152230" stroke="#25374a" stroke-width="1" />
+    <text x="576" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">WIN</text>
+    <text x="576" y="179" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">STREAK</text>
+    <text x="576" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#ff4655">1d</text>
+
+    <polygon points="664,150 741,150 741,221 734,228 657,228 657,157" fill="#152230" stroke="#25374a" stroke-width="1" />
+    <text x="667" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">BEST</text>
+    <text x="667" y="179" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">STREAK</text>
+    <text x="667" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#f5c451">4d</text>
+
+    <polygon points="755,150 832,150 832,221 825,228 748,228 748,157" fill="#152230" stroke="#25374a" stroke-width="1" />
+    <text x="758" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">ACT</text>
+    <text x="758" y="179" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">MATCHES</text>
+    <text x="758" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="800" fill="#2ee8c2">122</text>
+  </g>
+
+  <polygon points="16,2 858,2 858,236 844,250 2,250 2,16" fill="none" stroke="#364f69" stroke-width="1.5" />
+</svg>
