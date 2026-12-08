@@ -1,5 +1,5 @@
 {
-  "templateId": "valorant",
+  "templateId": "circuit",
   "username": "RustyUjjwal",
   "displayName": "Ujjwal Keshri",
   "tapeEdition": "Greatest Hits, 2026",
@@ -117,9 +117,9 @@
       "color": "#f1e05a"
     }
   ],
-  "currentStreak": 1,
+  "currentStreak": 2,
   "longestStreak": 4,
-  "totalContributions": 122,
+  "totalContributions": 123,
   "pullRequests": 0,
   "recentCommits": [
     "AniTube: feat(player): add sponsorblock skip hooks",
@@ -183,7 +183,7 @@
     34,
     0,
     42,
-    1
+    2
   ],
   "themeId": "classic",
   "circuitStyleId": "obsidian",
