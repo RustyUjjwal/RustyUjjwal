@@ -204,12 +204,12 @@
 <polygon class="val-peak" points="511,148 523.5,148 523.5,160.5 520.5,163.5 508,163.5 508,151" fill="#2ee8c2" />
 <polygon class="" points="511,168 523.5,168 523.5,180.5 520.5,183.5 508,183.5 508,171" fill="#ff4655" />
 <polygon class="" points="511,188 523.5,188 523.5,200.5 520.5,203.5 508,203.5 508,191" fill="#ff4655" />
-<polygon class="" points="531,68 543.5,68 543.5,80.5 540.5,83.5 528,83.5 528,71" fill="#162433" />
+<polygon class="" points="531,68 543.5,68 543.5,80.5 540.5,83.5 528,83.5 528,71" fill="#4b2330" />
 <polygon class="" points="531,88 543.5,88 543.5,100.5 540.5,103.5 528,103.5 528,91" fill="#4b2330" />
 <polygon class="" points="531,108 543.5,108 543.5,120.5 540.5,123.5 528,123.5 528,111" fill="#162433" />
-<polygon class="" points="531,128 543.5,128 543.5,140.5 540.5,143.5 528,143.5 528,131" fill="#162433" />
+<polygon class="" points="531,128 543.5,128 543.5,140.5 540.5,143.5 528,143.5 528,131" fill="#4b2330" />
 <polygon class="" points="531,148 543.5,148 543.5,160.5 540.5,163.5 528,163.5 528,151" fill="#4b2330" />
-<polygon class="" points="531,168 543.5,168 543.5,180.5 540.5,183.5 528,183.5 528,171" fill="#9c2d3c" />
+<polygon class="" points="531,168 543.5,168 543.5,180.5 540.5,183.5 528,183.5 528,171" fill="#162433" />
 <polygon class="" points="531,188 543.5,188 543.5,200.5 540.5,203.5 528,203.5 528,191" fill="#162433" />
 
     <!-- Legend -->
@@ -237,7 +237,7 @@
     <polygon points="573,150 650,150 650,221 643,228 566,228 566,157" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="576" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">WIN</text>
     <text x="576" y="179" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">STREAK</text>
-    <text x="576" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#ff4655">1d</text>
+    <text x="576" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#ff4655">2d</text>
 
     <polygon points="664,150 741,150 741,221 734,228 657,228 657,157" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="667" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">BEST</text>
@@ -247,7 +247,7 @@
     <polygon points="755,150 832,150 832,221 825,228 748,228 748,157" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="758" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">ACT</text>
     <text x="758" y="179" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">MATCHES</text>
-    <text x="758" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="800" fill="#2ee8c2">122</text>
+    <text x="758" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="800" fill="#2ee8c2">123</text>
   </g>
 
   <polygon points="16,2 858,2 858,236 844,250 2,250 2,16" fill="none" stroke="#364f69" stroke-width="1.5" />

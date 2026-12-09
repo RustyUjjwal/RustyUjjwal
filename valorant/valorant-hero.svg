@@ -147,7 +147,7 @@
     <line x1="694" y1="101" x2="816" y2="101" stroke="#25374a" stroke-width="1" />
 
     <text x="694" y="119" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.5" fill="#60768c">COMBAT OPS</text>
-    <text x="816" y="119" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#2ee8c2">122</text>
+    <text x="816" y="119" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#2ee8c2">123</text>
     <line x1="694" y1="128" x2="816" y2="128" stroke="#25374a" stroke-width="1" />
 
     <!-- Animated Spike Reticle Widget -->
@@ -165,7 +165,7 @@
     <!-- Match Combat Strip (3 mini KPI chips under viewport) -->
     <polygon points="550,246 634,246 634,284 628,290 544,290 544,252" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="554" y="261" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">STREAK</text>
-    <text x="554" y="281" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#ff4655">1D</text>
+    <text x="554" y="281" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#ff4655">2D</text>
 
     <polygon points="649,246 733,246 733,284 727,290 643,290 643,252" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="653" y="261" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">MVPS ★</text>
@@ -183,7 +183,7 @@
 
     <polygon class="ult-seg seg-0" points="244,327 265,327 261,343 240,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-1" points="273,327 294,327 290,343 269,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-2" points="302,327 323,327 319,343 298,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-3" points="331,327 352,327 348,343 327,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-0" points="360,327 381,327 377,343 356,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-1" points="389,327 410,327 406,343 385,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-2" points="418,327 439,327 435,343 414,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-3" points="447,327 468,327 464,343 443,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-0" points="476,327 497,327 493,343 472,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-1" points="505,327 526,327 522,343 501,343" fill="#2ee8c2" opacity="0.92" /><polygon class="ult-seg seg-2" points="534,327 555,327 551,343 530,343" fill="#ff4655" opacity="0.92" /><polygon class="ult-seg seg-3" points="563,327 584,327 580,343 559,343" fill="#ff4655" opacity="0.92" /><polygon class="ult-seg seg-0" points="592,327 613,327 609,343 588,343" fill="#ff4655" opacity="0.92" /><polygon class="" points="621,327 642,327 638,343 617,343" fill="#1c2c3c" opacity="0.55" /><polygon class="" points="650,327 671,327 667,343 646,343" fill="#1c2c3c" opacity="0.55" /><polygon class="" points="679,327 700,327 696,343 675,343" fill="#1c2c3c" opacity="0.55" />
 
-    <text x="818" y="339" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="1" fill="#2ee8c2">122 PTS</text>
+    <text x="818" y="339" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="1" fill="#2ee8c2">123 PTS</text>
   </g>
 
   <!-- Crisp Outer Border -->

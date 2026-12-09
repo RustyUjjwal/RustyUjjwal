@@ -58,7 +58,7 @@
         <polygon points="513,130 663,130 663,175 656,182 506,182 506,137" fill="#152230" stroke="#25374a" stroke-width="1" />
         <rect x="506" y="140" width="3" height="32" fill="#2ee8c2" />
         <text x="520" y="151" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#60768c">COMBAT OPS</text>
-        <text x="520" y="172" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="800" fill="#2ee8c2">122</text>
+        <text x="520" y="172" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="800" fill="#2ee8c2">123</text>
       </g>
 <g>
         <polygon points="682,130 832,130 832,175 825,182 675,182 675,137" fill="#152230" stroke="#25374a" stroke-width="1" />
