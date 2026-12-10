@@ -1,5 +1,5 @@
 {
-  "templateId": "valorant",
+  "templateId": "circuit",
   "username": "RustyUjjwal",
   "displayName": "Ujjwal Keshri",
   "tapeEdition": "Greatest Hits, 2026",
@@ -117,7 +117,7 @@
       "color": "#f1e05a"
     }
   ],
-  "currentStreak": 2,
+  "currentStreak": 0,
   "longestStreak": 4,
   "totalContributions": 123,
   "pullRequests": 0,

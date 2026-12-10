@@ -224,7 +224,7 @@
   <g transform="translate(622, 72)">
     <polygon points="7,0 204,0 204,37 197,44 0,44 0,7" fill="#0d1522" stroke="#1b3a49" stroke-width="1.1" stroke-opacity="1" />
     <text x="14" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.1" fill="#6f8b9c">CURRENT STREAK</text>
-    <text x="14" y="35" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#eab308">2 days</text>
+    <text x="14" y="35" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#eab308">0 days</text>
   </g>
 
   <g transform="translate(622, 124)">
