@@ -237,7 +237,7 @@
     <polygon points="573,150 650,150 650,221 643,228 566,228 566,157" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="576" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">WIN</text>
     <text x="576" y="179" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">STREAK</text>
-    <text x="576" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#ff4655">2d</text>
+    <text x="576" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#ff4655">0d</text>
 
     <polygon points="664,150 741,150 741,221 734,228 657,228 657,157" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="667" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">BEST</text>

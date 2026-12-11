@@ -165,7 +165,7 @@
     <!-- Match Combat Strip (3 mini KPI chips under viewport) -->
     <polygon points="550,246 634,246 634,284 628,290 544,290 544,252" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="554" y="261" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">STREAK</text>
-    <text x="554" y="281" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#ff4655">2D</text>
+    <text x="554" y="281" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#ff4655">0D</text>
 
     <polygon points="649,246 733,246 733,284 727,290 643,290 643,252" fill="#152230" stroke="#25374a" stroke-width="1" />
     <text x="653" y="261" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="1" fill="#60768c">MVPS ★</text>
