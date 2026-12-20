@@ -1,5 +1,5 @@
 {
-  "templateId": "valorant",
+  "templateId": "circuit",
   "username": "RustyUjjwal",
   "displayName": "Ujjwal Keshri",
   "tapeEdition": "Greatest Hits, 2026",
@@ -135,7 +135,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -183,6 +182,7 @@
     0,
     42,
     2,
+    0,
     0
   ],
   "themeId": "classic",
