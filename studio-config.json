@@ -1,5 +1,5 @@
 {
-  "templateId": "valorant",
+  "templateId": "circuit",
   "username": "RustyUjjwal",
   "displayName": "Ujjwal Keshri",
   "tapeEdition": "Greatest Hits, 2026",
@@ -19,42 +19,6 @@
   "tracks": [
     {
       "id": "track-1",
-      "name": "anilist-bio",
-      "description": "Auto-update your AniList bio with GitHub Actions: 12 rotating anime themes with banners, posters and live AniCards stats. No server needed, free to run in a public repo.",
-      "stars": 0,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/RustyUjjwal/anilist-bio"
-    },
-    {
-      "id": "track-2",
-      "name": "AniTube",
-      "description": "Scrobbles anime from official YouTube channels to AniList, with a built-in dashboard for the allowlist, playlist cache and scrobble log.",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/RustyUjjwal/AniTube"
-    },
-    {
-      "id": "track-3",
-      "name": "AniManga-Exporter-and-Scraper",
-      "description": "Export, analyze and back up your public MyAnimeList or AniList anime and manga lists to CSV, JSON, MAL XML, TXT, Markdown, Notion CSV and more.",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/RustyUjjwal/AniManga-Exporter-and-Scraper"
-    },
-    {
-      "id": "track-4",
-      "name": "Cyber-attack-and-physical-fault-differentiation",
-      "description": "Physics-Based Intrusion Detection System (IDS) for SCADA Power Grids. A MATLAB/Simulink cyber-physical testbed that differentiates False Data Injection (FDI) cyber-attacks from physical grid faults (LG, LL, LLG, LLL) using real-time V-I correlation and a custom SCADA HMI Dashboard.",
-      "stars": 0,
-      "language": "MATLAB",
-      "languageColor": "#e16737",
-      "url": "https://github.com/RustyUjjwal/Cyber-attack-and-physical-fault-differentiation"
-    },
-    {
-      "id": "track-5",
       "name": "koyomi",
       "description": "Turn your AniList watchlist into a live .ics calendar feed and get Discord/ntfy alerts when a Planning show's finale airs. No login needed. React + Express + SQLite/Turso, deployable on Netlify.",
       "stars": 0,
@@ -63,37 +27,73 @@
       "url": "https://github.com/RustyUjjwal/koyomi"
     },
     {
-      "id": "track-6",
-      "name": "fault-detection-strategy",
-      "description": "MATLAB repository by @RustyUjjwal",
+      "id": "track-2",
+      "name": "Automated-Solar-Tracking-System",
+      "description": "an Automated Solar Tracking System, one of my embedded system project",
       "stars": 0,
-      "language": "MATLAB",
-      "languageColor": "#e16737",
-      "url": "https://github.com/RustyUjjwal/fault-detection-strategy"
+      "language": "CSS",
+      "languageColor": "#563d7c",
+      "url": "https://github.com/RustyUjjwal/Automated-Solar-Tracking-System"
     },
     {
-      "id": "track-7",
-      "name": "My-CV",
-      "description": "TeX repository by @RustyUjjwal",
-      "stars": 0,
-      "language": "TeX",
-      "languageColor": "#8b949e",
-      "url": "https://github.com/RustyUjjwal/My-CV"
-    },
-    {
-      "id": "track-8",
+      "id": "track-3",
       "name": "IoT-Weather-Monitoring-Station",
       "description": "a weather monitoring sytem, one of my embedde system project",
       "stars": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "url": "https://github.com/RustyUjjwal/IoT-Weather-Monitoring-Station"
+    },
+    {
+      "id": "track-4",
+      "name": "anilist-bio",
+      "description": "Auto-update your AniList bio with GitHub Actions: 12 rotating anime themes with banners, posters and live AniCards stats. No server needed, free to run in a public repo.",
+      "stars": 0,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/RustyUjjwal/anilist-bio"
+    },
+    {
+      "id": "track-5",
+      "name": "AniTube",
+      "description": "Scrobbles anime from official YouTube channels to AniList, with a built-in dashboard for the allowlist, playlist cache and scrobble log.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/RustyUjjwal/AniTube"
+    },
+    {
+      "id": "track-6",
+      "name": "AniManga-Exporter-and-Scraper",
+      "description": "Export, analyze and back up your public MyAnimeList or AniList anime and manga lists to CSV, JSON, MAL XML, TXT, Markdown, Notion CSV and more.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/RustyUjjwal/AniManga-Exporter-and-Scraper"
+    },
+    {
+      "id": "track-7",
+      "name": "Cyber-attack-and-physical-fault-differentiation",
+      "description": "Physics-Based Intrusion Detection System (IDS) for SCADA Power Grids. A MATLAB/Simulink cyber-physical testbed that differentiates False Data Injection (FDI) cyber-attacks from physical grid faults (LG, LL, LLG, LLL) using real-time V-I correlation and a custom SCADA HMI Dashboard.",
+      "stars": 0,
+      "language": "MATLAB",
+      "languageColor": "#e16737",
+      "url": "https://github.com/RustyUjjwal/Cyber-attack-and-physical-fault-differentiation"
+    },
+    {
+      "id": "track-8",
+      "name": "fault-detection-strategy",
+      "description": "MATLAB repository by @RustyUjjwal",
+      "stars": 0,
+      "language": "MATLAB",
+      "languageColor": "#e16737",
+      "url": "https://github.com/RustyUjjwal/fault-detection-strategy"
     }
   ],
   "genres": [
     {
       "name": "Python",
-      "percent": 64,
+      "percent": 63,
       "color": "#3572a5"
     },
     {
@@ -117,9 +117,9 @@
       "color": "#f1e05a"
     }
   ],
-  "currentStreak": 0,
+  "currentStreak": 2,
   "longestStreak": 4,
-  "totalContributions": 123,
+  "totalContributions": 131,
   "pullRequests": 0,
   "recentCommits": [
     "AniTube: feat(player): add sponsorblock skip hooks",
@@ -183,7 +183,7 @@
     2,
     0,
     0,
-    0
+    8
   ],
   "themeId": "classic",
   "circuitStyleId": "obsidian",

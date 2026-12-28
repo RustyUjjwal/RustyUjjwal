@@ -46,13 +46,13 @@
 
         <line x1="200" y1="73" x2="756" y2="73" stroke="#142636" stroke-width="6" stroke-linecap="round" />
 
-        <line x1="200" y1="73" x2="556" y2="73" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
-        <line x1="200" y1="73" x2="556" y2="73" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
+        <line x1="200" y1="73" x2="550" y2="73" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
+        <line x1="200" y1="73" x2="550" y2="73" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
 
-        <circle cx="556" cy="73" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
-        <circle class="cb-via-glow" style="animation-delay: 0.00s" cx="556" cy="73" r="2.4" fill="#3572a5" />
+        <circle cx="550" cy="73" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
+        <circle class="cb-via-glow" style="animation-delay: 0.00s" cx="550" cy="73" r="2.4" fill="#3572a5" />
 
-        <text x="826" y="77" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">64%</text>
+        <text x="826" y="77" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">63%</text>
       </g>
       <g>
         <rect x="30" y="99" width="8" height="8" rx="1.5" fill="#e16737" />
