@@ -46,41 +46,41 @@
 
         <line x1="200" y1="73" x2="756" y2="73" stroke="#142636" stroke-width="6" stroke-linecap="round" />
 
-        <line x1="200" y1="73" x2="550" y2="73" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
-        <line x1="200" y1="73" x2="550" y2="73" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
+        <line x1="200" y1="73" x2="495" y2="73" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
+        <line x1="200" y1="73" x2="495" y2="73" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
 
-        <circle cx="550" cy="73" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
-        <circle class="cb-via-glow" style="animation-delay: 0.00s" cx="550" cy="73" r="2.4" fill="#3572a5" />
+        <circle cx="495" cy="73" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
+        <circle class="cb-via-glow" style="animation-delay: 0.00s" cx="495" cy="73" r="2.4" fill="#3572a5" />
 
-        <text x="826" y="77" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">63%</text>
+        <text x="826" y="77" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">53%</text>
       </g>
       <g>
-        <rect x="30" y="99" width="8" height="8" rx="1.5" fill="#e16737" />
-        <text x="48" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f4f5f9">MATLAB</text>
+        <rect x="30" y="99" width="8" height="8" rx="1.5" fill="#3178c6" />
+        <text x="48" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f4f5f9">TypeScript</text>
 
         <line x1="200" y1="103" x2="756" y2="103" stroke="#142636" stroke-width="6" stroke-linecap="round" />
 
-        <line x1="200" y1="103" x2="311" y2="103" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
-        <line x1="200" y1="103" x2="311" y2="103" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
+        <line x1="200" y1="103" x2="350" y2="103" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
+        <line x1="200" y1="103" x2="350" y2="103" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
 
-        <circle cx="311" cy="103" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
-        <circle class="cb-via-glow" style="animation-delay: 0.35s" cx="311" cy="103" r="2.4" fill="#e16737" />
+        <circle cx="350" cy="103" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
+        <circle class="cb-via-glow" style="animation-delay: 0.35s" cx="350" cy="103" r="2.4" fill="#3178c6" />
 
-        <text x="826" y="107" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">20%</text>
+        <text x="826" y="107" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">27%</text>
       </g>
       <g>
-        <rect x="30" y="129" width="8" height="8" rx="1.5" fill="#3178c6" />
-        <text x="48" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f4f5f9">TypeScript</text>
+        <rect x="30" y="129" width="8" height="8" rx="1.5" fill="#e16737" />
+        <text x="48" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#f4f5f9">MATLAB</text>
 
         <line x1="200" y1="133" x2="756" y2="133" stroke="#142636" stroke-width="6" stroke-linecap="round" />
 
-        <line x1="200" y1="133" x2="267" y2="133" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
-        <line x1="200" y1="133" x2="267" y2="133" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
+        <line x1="200" y1="133" x2="295" y2="133" stroke="url(#cb-trace-grad)" stroke-width="6" stroke-linecap="round" />
+        <line x1="200" y1="133" x2="295" y2="133" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.45" />
 
-        <circle cx="267" cy="133" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
-        <circle class="cb-via-glow" style="animation-delay: 0.70s" cx="267" cy="133" r="2.4" fill="#3178c6" />
+        <circle cx="295" cy="133" r="5.5" fill="#070b12" stroke="#eab308" stroke-width="1.6" />
+        <circle class="cb-via-glow" style="animation-delay: 0.70s" cx="295" cy="133" r="2.4" fill="#e16737" />
 
-        <text x="826" y="137" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">12%</text>
+        <text x="826" y="137" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" fill="#eab308">17%</text>
       </g>
       <g>
         <rect x="30" y="159" width="8" height="8" rx="1.5" fill="#64748b" />
