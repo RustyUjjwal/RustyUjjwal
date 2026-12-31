@@ -1,5 +1,5 @@
 {
-  "templateId": "circuit",
+  "templateId": "valorant",
   "username": "RustyUjjwal",
   "displayName": "Ujjwal Keshri",
   "tapeEdition": "Greatest Hits, 2026",
@@ -19,51 +19,15 @@
   "tracks": [
     {
       "id": "track-1",
-      "name": "AniManga-Exporter-and-Scraper",
-      "description": "Export, analyze and back up your public MyAnimeList or AniList anime and manga lists to CSV, JSON, MAL XML, TXT, Markdown, Notion CSV and more.",
+      "name": "Automated-Solar-Tracking-System",
+      "description": "an Automated Solar Tracking System, one of my embedded system project",
       "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/RustyUjjwal/AniManga-Exporter-and-Scraper"
+      "language": "CSS",
+      "languageColor": "#563d7c",
+      "url": "https://github.com/RustyUjjwal/Automated-Solar-Tracking-System"
     },
     {
       "id": "track-2",
-      "name": "AniTube",
-      "description": "Scrobbles anime from official YouTube channels to AniList, with a built-in dashboard for the allowlist, playlist cache and scrobble log.",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/RustyUjjwal/AniTube"
-    },
-    {
-      "id": "track-3",
-      "name": "koyomi",
-      "description": "Turn your AniList watchlist into a live .ics calendar feed and get Discord/ntfy alerts when a Planning show's finale airs. No login needed. React + Express + SQLite/Turso, deployable on Netlify.",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/RustyUjjwal/koyomi"
-    },
-    {
-      "id": "track-4",
-      "name": "GitDeck",
-      "description": "GitDeck is an interactive studio for designing animated, self-contained SVG GitHub profile READMEs. Choose from 23 themes and 59 style variants, sync live data from any GitHub username, export adaptive dark/light bundles as Markdown or ZIP, and keep stats fresh with a zero-dependency GitHub Actions auto-updater.",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/RustyUjjwal/GitDeck"
-    },
-    {
-      "id": "track-5",
-      "name": "IOCL-SERPL-Internship",
-      "description": "Industrial Trainee — Internship June 2025 - July 2025 Indian Oil Corporation Limited — SERPL, Bhubaneswar Pump Station (Jatni)",
-      "stars": 0,
-      "language": "Other",
-      "languageColor": "#8b949e",
-      "url": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship"
-    },
-    {
-      "id": "track-6",
       "name": "IoT-Weather-Monitoring-Station",
       "description": "a weather monitoring sytem, one of my embedde system project",
       "stars": 0,
@@ -72,13 +36,49 @@
       "url": "https://github.com/RustyUjjwal/IoT-Weather-Monitoring-Station"
     },
     {
-      "id": "track-7",
-      "name": "Automated-Solar-Tracking-System",
-      "description": "an Automated Solar Tracking System, one of my embedded system project",
+      "id": "track-3",
+      "name": "IOCL-SERPL-Internship",
+      "description": "Industrial Trainee — Internship June 2025 - July 2025 Indian Oil Corporation Limited — SERPL, Bhubaneswar Pump Station (Jatni)",
       "stars": 0,
-      "language": "CSS",
-      "languageColor": "#563d7c",
-      "url": "https://github.com/RustyUjjwal/Automated-Solar-Tracking-System"
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "url": "https://github.com/RustyUjjwal/IOCL-SERPL-Internship"
+    },
+    {
+      "id": "track-4",
+      "name": "AniManga-Exporter-and-Scraper",
+      "description": "Export, analyze and back up your public MyAnimeList or AniList anime and manga lists to CSV, JSON, MAL XML, TXT, Markdown, Notion CSV and more.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/RustyUjjwal/AniManga-Exporter-and-Scraper"
+    },
+    {
+      "id": "track-5",
+      "name": "AniTube",
+      "description": "Scrobbles anime from official YouTube channels to AniList, with a built-in dashboard for the allowlist, playlist cache and scrobble log.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/RustyUjjwal/AniTube"
+    },
+    {
+      "id": "track-6",
+      "name": "koyomi",
+      "description": "Turn your AniList watchlist into a live .ics calendar feed and get Discord/ntfy alerts when a Planning show's finale airs. No login needed. React + Express + SQLite/Turso, deployable on Netlify.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/RustyUjjwal/koyomi"
+    },
+    {
+      "id": "track-7",
+      "name": "GitDeck",
+      "description": "GitDeck is an interactive studio for designing animated, self-contained SVG GitHub profile READMEs. Choose from 23 themes and 59 style variants, sync live data from any GitHub username, export adaptive dark/light bundles as Markdown or ZIP, and keep stats fresh with a zero-dependency GitHub Actions auto-updater.",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/RustyUjjwal/GitDeck"
     },
     {
       "id": "track-8",
@@ -93,33 +93,33 @@
   "genres": [
     {
       "name": "Python",
-      "percent": 53,
+      "percent": 37,
       "color": "#3572a5"
     },
     {
+      "name": "HTML",
+      "percent": 30,
+      "color": "#e34c26"
+    },
+    {
       "name": "TypeScript",
-      "percent": 27,
+      "percent": 19,
       "color": "#3178c6"
     },
     {
       "name": "MATLAB",
-      "percent": 17,
+      "percent": 12,
       "color": "#e16737"
     },
     {
       "name": "TeX",
-      "percent": 2,
-      "color": "#64748b"
-    },
-    {
-      "name": "JavaScript",
       "percent": 1,
-      "color": "#f1e05a"
+      "color": "#64748b"
     }
   ],
-  "currentStreak": 4,
+  "currentStreak": 6,
   "longestStreak": 7,
-  "totalContributions": 198,
+  "totalContributions": 210,
   "pullRequests": 0,
   "recentCommits": [
     "AniTube: feat(player): add sponsorblock skip hooks",
@@ -183,7 +183,7 @@
     27,
     0,
     10,
-    33
+    45
   ],
   "themeId": "classic",
   "circuitStyleId": "obsidian",
