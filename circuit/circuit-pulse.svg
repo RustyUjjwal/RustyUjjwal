@@ -171,9 +171,9 @@
   <rect class="cb-peak" style="animation-delay: 0.28s" x="431" y="95" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
   <rect x="431" y="116" width="16" height="16" rx="3.5" fill="#1e7782" stroke="#1b4754" stroke-width="0.8" />
   <rect class="cb-peak" style="animation-delay: 0.70s" x="431" y="137" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 0.91s" x="431" y="158" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
+  <rect x="431" y="158" width="16" height="16" rx="3.5" fill="#1e7782" stroke="#1b4754" stroke-width="0.8" />
   <rect class="cb-peak" style="animation-delay: 1.12s" x="431" y="179" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 1.33s" x="431" y="200" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
+  <rect x="431" y="200" width="16" height="16" rx="3.5" fill="#1e7782" stroke="#1b4754" stroke-width="0.8" />
   <rect x="452" y="74" width="16" height="16" rx="3.5" fill="#101b28" stroke="#132130" stroke-width="0.8" />
   <rect x="452" y="95" width="16" height="16" rx="3.5" fill="#101b28" stroke="#132130" stroke-width="0.8" />
   <rect x="452" y="116" width="16" height="16" rx="3.5" fill="#101b28" stroke="#132130" stroke-width="0.8" />
@@ -182,7 +182,7 @@
   <rect x="452" y="179" width="16" height="16" rx="3.5" fill="#101b28" stroke="#132130" stroke-width="0.8" />
   <rect x="452" y="200" width="16" height="16" rx="3.5" fill="#101b28" stroke="#132130" stroke-width="0.8" />
   <rect class="cb-peak" style="animation-delay: 0.33s" x="473" y="74" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 0.54s" x="473" y="95" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 0.54s" x="473" y="95" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
   <rect class="cb-peak" style="animation-delay: 0.75s" x="473" y="116" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
   <rect class="cb-peak" style="animation-delay: 0.96s" x="473" y="137" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
   <rect class="cb-peak" style="animation-delay: 1.17s" x="473" y="158" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
@@ -209,13 +209,13 @@
   <rect x="536" y="158" width="16" height="16" rx="3.5" fill="#143c4a" stroke="#1b4754" stroke-width="0.8" />
   <rect x="536" y="179" width="16" height="16" rx="3.5" fill="#1e7782" stroke="#1b4754" stroke-width="0.8" />
   <rect x="536" y="200" width="16" height="16" rx="3.5" fill="#143c4a" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 0.85s" x="557" y="74" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 1.06s" x="557" y="95" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 1.27s" x="557" y="116" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 1.48s" x="557" y="137" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 1.69s" x="557" y="158" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
-  <rect x="557" y="179" width="16" height="16" rx="3.5" fill="#1e7782" stroke="#1b4754" stroke-width="0.8" />
-  <rect class="cb-peak" style="animation-delay: 2.11s" x="557" y="200" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 0.85s" x="557" y="74" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 1.06s" x="557" y="95" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 1.27s" x="557" y="116" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 1.48s" x="557" y="137" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 1.69s" x="557" y="158" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 1.90s" x="557" y="179" width="16" height="16" rx="3.5" fill="#eab308" stroke="#1b4754" stroke-width="0.8" />
+  <rect class="cb-peak" style="animation-delay: 2.11s" x="557" y="200" width="16" height="16" rx="3.5" fill="#a8fff9" stroke="#1b4754" stroke-width="0.8" />
 
   <line x1="600" y1="68" x2="600" y2="218" stroke="#173847" stroke-width="1.2" />
   <circle cx="600" cy="68" r="2.2" fill="#eab308" opacity="0.85" />
@@ -224,7 +224,7 @@
   <g transform="translate(622, 72)">
     <polygon points="7,0 204,0 204,37 197,44 0,44 0,7" fill="#0d1522" stroke="#1b3a49" stroke-width="1.1" stroke-opacity="1" />
     <text x="14" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.1" fill="#6f8b9c">CURRENT STREAK</text>
-    <text x="14" y="35" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#eab308">4 days</text>
+    <text x="14" y="35" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#eab308">6 days</text>
   </g>
 
   <g transform="translate(622, 124)">
@@ -236,6 +236,6 @@
   <g transform="translate(622, 176)">
     <polygon points="7,0 204,0 204,37 197,44 0,44 0,7" fill="#0d1522" stroke="#1b3a49" stroke-width="1.1" stroke-opacity="1" />
     <text x="14" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.1" fill="#6f8b9c">ANNUAL CYCLES</text>
-    <text x="14" y="35" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#f4f5f9">198</text>
+    <text x="14" y="35" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#f4f5f9">219</text>
   </g>
 </svg>

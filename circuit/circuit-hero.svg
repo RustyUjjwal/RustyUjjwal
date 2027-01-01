@@ -63,7 +63,7 @@
 
     <!-- Dynamic Project Nodes Wired Directly to All 6 Highlighted Circuit Endpoints -->
     
-      <!-- Project Endpoint EP-01: AniManga-Exporter-and-Scraper -->
+      <!-- Project Endpoint EP-01: IoT-Weather-Monitoring-Station -->
       <g>
         <path id="cb-ep-path-0" d="M 184 136 L 229 136 L 239 136" fill="none" stroke="#eab308" stroke-width="1.5" stroke-opacity="0.24" stroke-linecap="round" stroke-linejoin="round" />
 
@@ -95,14 +95,14 @@
           <text x="11" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#eab308">EP-01</text>
           <text x="154" y="15.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#eab308">★ 0</text>
 
-          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">AniManga-Exporter…</text>
+          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">IoT-Weather-Monit…</text>
 
-          <circle cx="14.5" cy="44" r="3" fill="#3178c6" />
-          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">TypeScript</text>
+          <circle cx="14.5" cy="44" r="3" fill="#f1e05a" />
+          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">JavaScript</text>
           <text x="154" y="47" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="0.9" fill="#eab308" opacity="0.85">LINK</text>
         </g>
       </g>
-      <!-- Project Endpoint EP-02: AniTube -->
+      <!-- Project Endpoint EP-02: Automated-Solar-Tracking-System -->
       <g>
         <path id="cb-ep-path-1" d="M 184 275 L 211 275 L 221 278" fill="none" stroke="#eab308" stroke-width="1.5" stroke-opacity="0.24" stroke-linecap="round" stroke-linejoin="round" />
 
@@ -134,14 +134,14 @@
           <text x="11" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#eab308">EP-02</text>
           <text x="154" y="15.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#eab308">★ 0</text>
 
-          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">AniTube</text>
+          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">Automated-Solar-T…</text>
 
-          <circle cx="14.5" cy="44" r="3" fill="#3178c6" />
-          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">TypeScript</text>
+          <circle cx="14.5" cy="44" r="3" fill="#f1e05a" />
+          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">JavaScript</text>
           <text x="154" y="47" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="0.9" fill="#eab308" opacity="0.85">LINK</text>
         </g>
       </g>
-      <!-- Project Endpoint EP-03: koyomi -->
+      <!-- Project Endpoint EP-03: IOCL-SERPL-Internship -->
       <g>
         <path id="cb-ep-path-2" d="M 184 369 L 232 369 L 242 363" fill="none" stroke="#eab308" stroke-width="1.5" stroke-opacity="0.24" stroke-linecap="round" stroke-linejoin="round" />
 
@@ -173,14 +173,14 @@
           <text x="11" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#eab308">EP-03</text>
           <text x="154" y="15.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#eab308">★ 0</text>
 
-          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">koyomi</text>
+          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">IOCL-SERPL-Intern…</text>
 
-          <circle cx="14.5" cy="44" r="3" fill="#3178c6" />
-          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">TypeScript</text>
+          <circle cx="14.5" cy="44" r="3" fill="#e34c26" />
+          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">HTML</text>
           <text x="154" y="47" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="0.9" fill="#eab308" opacity="0.85">LINK</text>
         </g>
       </g>
-      <!-- Project Endpoint EP-04: GitDeck -->
+      <!-- Project Endpoint EP-04: AniManga-Exporter-and-Scraper -->
       <g>
         <path id="cb-ep-path-3" d="M 676 174 L 567 174 L 557 174" fill="none" stroke="#eab308" stroke-width="1.5" stroke-opacity="0.24" stroke-linecap="round" stroke-linejoin="round" />
 
@@ -212,14 +212,14 @@
           <text x="11" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#eab308">EP-04</text>
           <text x="154" y="15.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#eab308">★ 0</text>
 
-          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">GitDeck</text>
+          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">AniManga-Exporter…</text>
 
           <circle cx="14.5" cy="44" r="3" fill="#3178c6" />
           <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">TypeScript</text>
           <text x="154" y="47" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="0.9" fill="#eab308" opacity="0.85">LINK</text>
         </g>
       </g>
-      <!-- Project Endpoint EP-05: IOCL-SERPL-Internship -->
+      <!-- Project Endpoint EP-05: AniTube -->
       <g>
         <path id="cb-ep-path-4" d="M 676 313 L 665 313 L 655 319" fill="none" stroke="#eab308" stroke-width="1.5" stroke-opacity="0.24" stroke-linecap="round" stroke-linejoin="round" />
 
@@ -251,14 +251,14 @@
           <text x="11" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#eab308">EP-05</text>
           <text x="154" y="15.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#eab308">★ 0</text>
 
-          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">IOCL-SERPL-Intern…</text>
+          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">AniTube</text>
 
-          <circle cx="14.5" cy="44" r="3" fill="#8b949e" />
-          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">Other</text>
+          <circle cx="14.5" cy="44" r="3" fill="#3178c6" />
+          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">TypeScript</text>
           <text x="154" y="47" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="0.9" fill="#eab308" opacity="0.85">LINK</text>
         </g>
       </g>
-      <!-- Project Endpoint EP-06: IoT-Weather-Monitoring-Station -->
+      <!-- Project Endpoint EP-06: koyomi -->
       <g>
         <path id="cb-ep-path-5" d="M 676 409 L 420 409 L 409 398" fill="none" stroke="#eab308" stroke-width="1.5" stroke-opacity="0.24" stroke-linecap="round" stroke-linejoin="round" />
 
@@ -290,10 +290,10 @@
           <text x="11" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#eab308">EP-06</text>
           <text x="154" y="15.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#eab308">★ 0</text>
 
-          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">IoT-Weather-Monit…</text>
+          <text x="11" y="32.5" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f5f9">koyomi</text>
 
-          <circle cx="14.5" cy="44" r="3" fill="#f1e05a" />
-          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">JavaScript</text>
+          <circle cx="14.5" cy="44" r="3" fill="#3178c6" />
+          <text x="22" y="47" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" fill="#b7cbd7">TypeScript</text>
           <text x="154" y="47" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" letter-spacing="0.9" fill="#eab308" opacity="0.85">LINK</text>
         </g>
       </g>
@@ -334,7 +334,7 @@
 
       <line x1="158" y1="8" x2="158" y2="32" stroke="#173847" stroke-width="1.1" />
       <text x="170" y="15" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.1" fill="#6f8b9c">CYCLES</text>
-      <text x="170" y="31" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="800" fill="#f4f5f9">198</text>
+      <text x="170" y="31" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="800" fill="#f4f5f9">219</text>
     </g>
 
     <!-- Symmetrical 4-Corner Tactical Brackets following outer chamfer -->
